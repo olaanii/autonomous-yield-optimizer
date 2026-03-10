@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "start:integration": "node integration/server.js",
+    "test:integration": "node integration/tests/run-e2e.js"
+  },
   "dependencies": {
     "axios": "^1.13.6",
     "dotenv": "^17.3.1",

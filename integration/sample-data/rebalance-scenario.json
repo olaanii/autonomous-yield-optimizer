@@ -1,0 +1,20 @@
+{
+  "name": "mvp-rebalance-simulation",
+  "description": "Sample scenario used for integration e2e checks.",
+  "settings": {
+    "maxRiskLevel": "medium",
+    "minApyThreshold": 2,
+    "maxGasPerTx": 15,
+    "rebalanceInterval": 10,
+    "preferredAssets": ["USDC", "ETH"],
+    "enabledChains": ["Ethereum", "Arbitrum", "Polygon", "Base"],
+    "slippageTolerance": 0.5,
+    "autoRebalance": true
+  },
+  "expectations": {
+    "minYields": 1,
+    "minWalletHoldings": 1,
+    "minEventsAfterCycle": 1,
+    "minTransactionsAfterCycle": 1
+  }
+}

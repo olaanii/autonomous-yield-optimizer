@@ -1,0 +1,9 @@
+{
+  "short_name": "YieldOpt",
+  "name": "Autonomous Cross-Chain Yield Optimizer Dashboard",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0b0e17",
+  "background_color": "#0b0e17"
+}
